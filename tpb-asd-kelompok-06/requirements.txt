@@ -1,0 +1,19 @@
+# requirements.txt
+# Daftar library eksternal (pihak ketiga) yang digunakan proyek ini.
+# Install dengan: pip install -r requirements.txt
+
+numpy>=1.24.0
+
+# ─── Catatan ──────────────────────────────────────────────────────────────────
+# Library berikut adalah bawaan Python (stdlib) — TIDAK perlu di-install:
+#   - typing       (type hints)
+#   - dataclasses  (dataclass decorator)
+#   - sys          (system operations)
+#   - os           (OS interface)
+#   - time         (timing / perf_counter)
+#   - random       (random number generation)
+#   - csv          (CSV file I/O)
+# ──────────────────────────────────────────────────────────────────────────────
+
+# Opsional — untuk menjalankan unit test:
+pytest>=7.0.0
