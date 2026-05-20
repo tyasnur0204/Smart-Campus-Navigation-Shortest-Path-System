@@ -163,4 +163,4 @@ Benchmark dijalankan pada 5 ukuran graf berbeda dengan 5 ulangan per skenario (s
 
 ## 🤖 Penggunaan AI
 
-Proyek ini menggunakan bantuan AI (Claude - Anthropic) sebagai alat bantu pembelajaran. Log lengkap penggunaan AI tersedia di folder `AI_Log/`.
+AI digunakan sebagai alat bantu pembelajaran, implementasi tetap dikerjakan oleh tim. Log penggunaan AI tersedia di folder `AI_Log/`.
