@@ -1,3 +1,5 @@
+from src.modules.modul1_graph import Graph
+from typing import List
 # — Node Linked List internal —
 class _LLNode:
     def __init__(self, data):
