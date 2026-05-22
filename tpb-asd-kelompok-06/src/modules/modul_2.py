@@ -1,4 +1,4 @@
-from src.modules.modul1_graph import Graph
+from modules.modul_1 import Graph
 from typing import Dict, List, Optional, Tuple
 # — Dijkstra (implementasikan dari sini) —
 def dijkstra(graph: Graph, source: str) -> Tuple[Dict[str, int],

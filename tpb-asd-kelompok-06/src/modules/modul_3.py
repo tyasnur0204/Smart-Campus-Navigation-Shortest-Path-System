@@ -1,4 +1,4 @@
-from src.modules.modul1_graph import Graph
+from modules.modul_1 import Graph
 from typing import List, Optional
 # — Node Linked List internal —
 class _LLNode:

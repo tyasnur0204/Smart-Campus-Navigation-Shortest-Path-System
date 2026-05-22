@@ -1,3 +1,10 @@
+import time
+from modules.modul_1 import GEDUNG_DATA, generate_edges, Graph
+from modules.modul_2 import dijkstra, reconstruct_path
+from modules.modul_3 import bfs, dfs
+from modules.modul_4 import BSTGedung
+from modules.modul_5 import deteksi_terisolasi
+
 def main():
     g = Graph()
     bst = BSTGedung()

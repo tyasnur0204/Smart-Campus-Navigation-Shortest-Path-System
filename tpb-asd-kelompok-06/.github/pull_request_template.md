@@ -5,19 +5,19 @@
 <!-- Jelaskan apa yang diimplementasikan / diperbaiki -->
 
 ## Modul yang Berubah
-- [ ] data_structures/linked_list.py
-- [ ] data_structures/stack.py
-- [ ] data_structures/bst.py
-- [ ] data_structures/graph.py
-- [ ] modules/modul_X.py
-- [ ] main.py
+- [x] data_structures/linked_list.py
+- [x] data_structures/stack.py
+- [x] data_structures/bst.py
+- [x] data_structures/graph.py
+- [x] modules/modul_X.py
+- [x] main.py
 
 ## Checklist Sebelum Merge
-- [ ] Kode berjalan tanpa error (python main.py)
-- [ ] Unit test lulus (pytest tests/ -v)
-- [ ] Analisis Big-O ditulis sebagai docstring
-- [ ] Tidak ada kode debug / print sementara tertinggal
-- [ ] README diupdate jika ada perubahan cara menjalankan
+- [x] Kode berjalan tanpa error (python main.py)
+- [x] Unit test lulus (pytest tests/ -v)
+- [x] Analisis Big-O ditulis sebagai docstring
+- [x] Tidak ada kode debug / print sementara tertinggal
+- [x] README diupdate jika ada perubahan cara menjalankan
 
 ## Hasil Uji Singkat
 <!-- Paste output program / screenshot CLI -->

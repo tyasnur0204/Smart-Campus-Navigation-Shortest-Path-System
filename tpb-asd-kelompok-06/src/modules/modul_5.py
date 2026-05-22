@@ -1,7 +1,7 @@
 from typing import List, Tuple
 
-from data_structures.modul1_graph import Graph
-from data_structures.modul3_bfs_dfs import bfs 
+from modules.modul_1 import Graph
+from modules.modul_3 import bfs
 
 def deteksi_terisolasi(graph: Graph, gateway: str = 'A1') -> List[Tuple[str, str]]:
     """
